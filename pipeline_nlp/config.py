@@ -11,7 +11,7 @@ TRANSCRICOES = BASE / "Transcricoes_formato_novo"      # .docx no formato [hh:mm
 ROTEIRO = AQUI / "roteiro.xlsx"                       # roteiro por PERGUNTA (25 linhas); não é o roteiro por blocos do seu script original
 GOLD = AQUI / "gold"                                   # gabaritos de segmentação/roteamento
 RESULTADOS = AQUI / "resultados"                       # tabelas geradas pelo avaliador
-MATRIZ_GABARITO = BASE / "Gabarito" / "matriz_gabarito.xlsx"   # abas Gabarito (10 reais) e Planejadas (20)
+MATRIZ_GABARITO = BASE / "Gabarito" / "matriz_gabarito.xlsx"   # abas Gabarito (10 com relatório humano) e Planejadas (20)
 ANO_PROJETO = 2026                                     # o ano não é dito na entrevista; compõe o código ENT-AAAA-NNN
 
 # Cada linha do roteiro (na ordem do arquivo) -> identificador da PERGUNTA a que ela pertence.

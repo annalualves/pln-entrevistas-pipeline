@@ -63,7 +63,7 @@ e cada seção do relatório (mesma estrutura do relatório gabarito: perfil, di
 Método A = cada fato vira frase por modelos escritos à mão (sem LLM; plano B e linha de base). Método B = o Ollama redige a seção em prosa com os mesmos fatos; o prompt proíbe números e nomes novos
 e `verificar_numeros` avisa se aparecer número sem base. O professor liberou o LLM nesta etapa: a matriz é o produto principal, o relatório é o complemento.
 Métricas: cobertura de temas (dos temas citados por >= 30% dos entrevistados, quantos o texto menciona), fidelidade numérica (números do texto que existem nos fatos), ROUGE-1/L contra o relatório gabarito
-(só no grupo das 10 reais, que são as únicas com relatório gabarito) e o erro, em pontos percentuais, que a matriz prevista causa nos percentuais do relatório. Cada grupo gera UM relatório; por isso não há IC95%.
+(só no grupo das 10 com relatório humano, que são as únicas com relatório gabarito) e o erro, em pontos percentuais, que a matriz prevista causa nos percentuais do relatório. Cada grupo gera UM relatório; por isso não há IC95%.
 Cuidados: (1) para o método A cobertura e fidelidade são 100% por construção (ele lista os temas >= 30% e só escreve números dos fatos) — as métricas só discriminam quando o Ollama entra (`--llm`);
 (2) o ROUGE contra um relatório escrito por uma pessoa é baixo para qualquer método (o gabarito tem contexto e interpretação que não estão na matriz); serve para comparar A com B, não como nota absoluta;
 (3) o relatório com o llama3 já foi gerado na máquina da autora (5 seções, todos os números conferidos contra a matriz), mas a avaliação `--etapa 6 --llm llama3` ainda não foi rodada: sem ela o método B não aparece nas métricas nem no painel.
@@ -84,11 +84,11 @@ O ano do código (ENT-**2026**-NNN) não aparece na entrevista; vem de `ANO_PROJ
 - `leitura.py` — etapa 0. `roteamento.py` — etapa 1. `perfil.py` — etapa 2. `categorias.py` — etapa 3. `listas.py` — etapa 4. `texto_livre.py` — etapa 5. `relatorio.py` — etapa 6. `gerar_matriz.py` — pasta de .docx -> matriz em Excel. `pipeline.py` — tudo junto. `texto.py` — normalização e TF-IDF; `modelos.py` — Naive Bayes (ambos em Python puro).
 - `metricas.py` — precisão, revocação, F1, ROUGE, acurácia e intervalo de confiança por bootstrap (reamostra entrevistas).
 - `avaliar.py` — roda as etapas contra o gabarito, desenha os gráficos e grava os detalhes. `graficos.py` — todos os gráficos (cores: método A azul, B laranja).
-- `gold/` — gabarito de segmentação e roteamento das 30 entrevistas (`pares_reais.json`, `pares_planejadas.json`).
+- `gold/` — gabarito de segmentação e roteamento das 30 entrevistas (`pares_com_relatorio.json`, `pares_planejadas.json`).
 
 ## Regras do jogo
 
-- **dev** = 10 reais + planejadas 052–061 (pode olhar os erros e ajustar). **teste** = planejadas 062–071 (só no fim).
+- **dev** = 10 com relatório humano + planejadas 052–061 (pode olhar os erros e ajustar). **teste** = planejadas 062–071 (só no fim).
 - Cada etapa é avaliada recebendo a entrada CERTA do gabarito, para saber de qual etapa vem cada erro.
 - Atenção: as perguntas das planejadas vêm de modelos comuns a dev e teste; o teste é, portanto, otimista. Uma entrevista real
   nova tende a ser mais difícil.

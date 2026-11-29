@@ -1,4 +1,7 @@
 ﻿grupo;metodo;entrada;cobertura;fidelidade;rouge1;rougeL
-10 entrevistas de teste;A: frases;gabarito;1,000;1,000;;
-10 entrevistas de teste;A: frases;pipeline;0,893;1,000;;
-10 entrevistas de teste;B: Ollama llama3;gabarito;1,000;1,000;;
+10 com relatório humano (ENT-042 a 051);A: frases;gabarito;1,000;1,000;0,275;0,135
+10 com relatório humano (ENT-042 a 051);A: frases;pipeline;1,000;1,000;0,275;0,135
+10 com relatório humano (ENT-042 a 051);B: Ollama llama3;gabarito;0,895;1,000;0,367;0,169
+20 entrevistas de dev;A: frases;gabarito;1,000;1,000;;
+20 entrevistas de dev;A: frases;pipeline;1,000;1,000;;
+20 entrevistas de dev;B: Ollama llama3;gabarito;1,000;1,000;;

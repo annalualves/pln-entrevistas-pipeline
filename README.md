@@ -8,7 +8,6 @@ Pipeline em **Python puro** (sem LLM na extração) que lê transcrições de en
 Projeto final de Processamento de Linguagem Natural — PUC Minas, Ciência de Dados e Inteligência Artificial.
 
 > **Dados 100% sintéticos.** Todas as entrevistas deste repositório foram geradas artificialmente; não há dado pessoal real (LGPD). Entrevistas reais ficam para trabalhos futuros.
-> Alguns nomes internos (como "reais" em `pares_reais.json` ou em rótulos de gráfico) são resquício da versão inicial e também se referem a entrevistas sintéticas.
 
 ## O que o projeto faz
 

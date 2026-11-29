@@ -23,7 +23,7 @@ from .texto import normalizar, palavras
 
 def carregar_gold(conjunto):
     gold = {}
-    for arq in ("pares_reais.json", "pares_planejadas.json"):
+    for arq in ("pares_com_relatorio.json", "pares_planejadas.json"):
         gold.update(json.load(open(config.GOLD / arq, encoding="utf-8")))
     if conjunto != "todos":
         gold = {k: v for k, v in gold.items() if v["conjunto"] == conjunto}
@@ -481,7 +481,7 @@ def etapa6(gold, conjunto, modelos_llm=(), llm_pipeline=False):
     mp = relatorio.carregar_matriz(caminho, tx)
     cods = {g["codigo"] for g in gold.values()}
     num = lambda c: int(c[-3:])
-    grupos = ([("10 reais (ENT-042 a 051)", {c for c in cods if num(c) <= 51})] if conjunto != "teste" else []) + [(f"{len(cods)} entrevistas de {conjunto}", cods)]
+    grupos = ([("10 com relatório humano (ENT-042 a 051)", {c for c in cods if num(c) <= 51})] if conjunto != "teste" else []) + [(f"{len(cods)} entrevistas de {conjunto}", cods)]
     metodos = [("A: frases", "frases", None)] + [(f"B: Ollama {m}", "llm", m) for m in modelos_llm]
     ref = _gabarito_relatorio()
     resultados, linhas = {}, []
@@ -510,7 +510,7 @@ def etapa6(gold, conjunto, modelos_llm=(), llm_pipeline=False):
                     ok, tot = ok + a, tot + b
                 cob, fid = det / n_exig if n_exig else 1.0, ok / tot if tot else 1.0
                 r1 = rl = None
-                if ref and nome_g.startswith("10 reais"):
+                if ref and nome_g.startswith("10 com relatório"):
                     tg = palavras(" ".join(ref[s] for s in (2, 3, 4, 5) if s in ref))
                     th = palavras(" ".join(textos[s] for s in (2, 3, 4, 5)))
                     r1, rl = rouge_n(tg, th, 1), rouge_l(tg, th)
