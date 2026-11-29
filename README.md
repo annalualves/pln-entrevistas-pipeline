@@ -9,6 +9,12 @@ Projeto final de Processamento de Linguagem Natural — PUC Minas, Ciência de D
 
 > **Dados 100% sintéticos.** Todas as entrevistas deste repositório foram geradas artificialmente; não há dado pessoal real (LGPD). Entrevistas reais ficam para trabalhos futuros.
 
+## Vídeo, slides e relatório
+
+- 🎥 **Vídeo de apresentação:** [youtu.be/j6cwZG-OZW0](https://youtu.be/j6cwZG-OZW0) (YouTube, não listado)
+- 📊 **Slides:** [Slides da apresentação.pptx](Slides%20da%20apresenta%C3%A7%C3%A3o.pptx)
+- 📄 **Relatório final:** [Relatório_Final_PLN__Anna_Luiza.pdf](Relat%C3%B3rio_Final_PLN__Anna_Luiza.pdf)
+
 ## O que o projeto faz
 
 Cada etapa tem **dois métodos** (A = regras escritas à mão; B = técnica treinada/diferente) e métricas próprias.
