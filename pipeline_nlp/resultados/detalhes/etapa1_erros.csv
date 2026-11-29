@@ -1,0 +1,164 @@
+﻿metodo;codigo;certo;previsto;pergunta
+A_regex;ENT-2026-062;mun;gen;Entendi. E qual é o município em que a senhora mora?
+A_regex;ENT-2026-062;cult;sem_campo;Tá. E aí, a senhora notou se mudou alguma coisa nas festas e nos costumes daqui nos últimos tempos?
+A_regex;ENT-2026-062;cult;sem_campo;E o pessoal participa das festas ainda?
+A_regex;ENT-2026-062;perc;sem_campo;Certo. A senhora chegou a ver gente de fora chegando pra trabalhar na região?
+A_regex;ENT-2026-062;mig;sem_campo;Certo. E o que mudou aqui com a chegada dessa gente toda?
+A_regex;ENT-2026-062;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-062;trab;perc;Entendi. E emprego, trabalho aqui no município, a senhora notou alguma mudança?
+A_regex;ENT-2026-062;saude;sem_campo;Certo. E no posto de saúde ou no hospital, a senhora percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-062;seg;sem_campo;E a segurança, como que a senhora tá vendo a violência aqui hoje?
+A_regex;ENT-2026-062;seg;sem_campo;E a senhora tem medo de sair?
+A_regex;ENT-2026-062;dlt;sem_campo;Quais são os tipos de violência ou delitos mais comuns que a senhora tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-062;dem2;sem_campo;E o que a senhora acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-062;infra2;sem_campo;Uai, é? E a senhora acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-062;amb;sem_campo;E o meio ambiente? Como tá o ar, os rios, as matas?
+A_regex;ENT-2026-062;conh;sem_campo;Pra fechar, queria perguntar especificamente sobre a Mineradora Horizonte do Norte. A senhora conhece a empresa? Sabe com o que ela trabalha
+A_regex;ENT-2026-062;emp;sem_campo;Hum. E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Córrego Fundo?
+A_regex;ENT-2026-062;dem3;sem_campo;Ahã, entendi. Tem mais alguma coisa que a senhora queira deixar registrada, alguma sugestão?
+A_regex;ENT-2026-063;mun;gen;Sei. E qual é o município em que a senhora mora?
+A_regex;ENT-2026-063;mun;gen;E vocês moram aqui há quanto tempo?
+A_regex;ENT-2026-063;mig;sem_campo;Perfeito. E quais foram as mudanças que a senhora percebeu com a chegada desses trabalhadores?
+A_regex;ENT-2026-063;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-063;saude;sem_campo;E no posto de saúde ou no hospital, a senhora percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-063;seg;sem_campo;Agora sobre segurança. Como a senhora avalia a questão da segurança e da violência aqui na comunidade atualmente?
+A_regex;ENT-2026-063;dlt;sem_campo;Quais são os tipos de violência ou delitos mais comuns que a senhora tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-063;dem2;sem_campo;Entendi. E o que a senhora acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-063;infra2;sem_campo;Sei. E a senhora acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-063;conh;sem_campo;Pra fechar, queria perguntar especificamente sobre a Mineradora Serras do Sul. A senhora conhece a empresa? Sabe com o que ela trabalha?
+A_regex;ENT-2026-063;emp;sem_campo;Sei. E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Vila do Carmo?
+A_regex;ENT-2026-063;dem3;sem_campo;A senhora tem mais alguma preocupação ou sugestão que gostaria de registrar sobre a mineradora?
+A_regex;ENT-2026-064;mun;gen;Ok. E qual é o município em que você mora?
+A_regex;ENT-2026-064;perc;cult;Ok. Chegou muito trabalhador de fora? Você percebeu?
+A_regex;ENT-2026-064;perc;cult;E dá pra perceber de onde eles vêm?
+A_regex;ENT-2026-064;mig;cult;Tá bom. E quais as mudanças que vieram com esses trabalhadores?
+A_regex;ENT-2026-064;dem1;perc;Tá bom. E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-064;trab;perc;Tá bom. E o trabalho aqui no município: você notou alguma mudança nas oportunidades?
+A_regex;ENT-2026-064;saude;sem_campo;E no posto de saúde ou no hospital, você percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-064;seg;srv;Sobre segurança e violência aqui na comunidade, como você avalia hoje?
+A_regex;ENT-2026-064;seg;srv;E o bairro mudou à noite?
+A_regex;ENT-2026-064;dlt;sem_campo;Certo, obrigada. Quais são os tipos de violência ou delitos mais comuns que você tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-064;dem2;sem_campo;E o que você acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-064;infra2;sem_campo;Certo, obrigada. E você acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-064;conh;sem_campo;Ok. Pra fechar, queria perguntar especificamente sobre a Mineradora Horizonte do Norte. Você conhece a empresa? Sabe com o que ela trabalha?
+A_regex;ENT-2026-064;emp;sem_campo;Ok. E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Vila Nova?
+A_regex;ENT-2026-064;dem3;sem_campo;Quer deixar mais alguma preocupação ou sugestão sobre a mineradora?
+A_regex;ENT-2026-065;mun;gen;Anotado. E qual é o município em que você mora?
+A_regex;ENT-2026-065;mun;gen;E o senhor mexe com o quê?
+A_regex;ENT-2026-065;perc;cult;Você notou a chegada de trabalhadores de outras regiões?
+A_regex;ENT-2026-065;perc;cult;Como é a relação com eles?
+A_regex;ENT-2026-065;mig;cult;Entendido. Quais impactos você percebeu a partir da chegada desses trabalhadores?
+A_regex;ENT-2026-065;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-065;saude;sem_campo;E no posto de saúde ou no hospital, você percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-065;seg;srv;Entendido. Como você avalia a segurança e a violência na comunidade hoje?
+A_regex;ENT-2026-065;seg;srv;E o que ajudou ou piorou isso?
+A_regex;ENT-2026-065;dlt;sem_campo;Quais são os tipos de violência ou delitos mais comuns que você tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-065;dem2;sem_campo;E o que você acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-065;infra2;sem_campo;Anotado. E você acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-065;conh;sem_campo;Ok. Pra fechar, queria perguntar especificamente sobre a Mineradora Vale Dourado. Você conhece a empresa? Sabe com o que ela trabalha?
+A_regex;ENT-2026-065;emp;sem_campo;E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Rio Fundo?
+A_regex;ENT-2026-065;dem3;sem_campo;Certo. Gostaria de registrar mais alguma preocupação ou sugestão sobre a mineradora?
+A_regex;ENT-2026-066;mun;gen;E qual é o município em que a senhora mora?
+A_regex;ENT-2026-066;mun;gen;E a senhora planta o quê?
+A_regex;ENT-2026-066;cult;sem_campo;E aí, a senhora notou se mudou alguma coisa nas festas e nos costumes daqui nos últimos tempos?
+A_regex;ENT-2026-066;cult;sem_campo;E a senhora participa?
+A_regex;ENT-2026-066;perc;sem_campo;Hum. A senhora chegou a ver gente de fora chegando pra trabalhar na região?
+A_regex;ENT-2026-066;mig;sem_campo;Uai, é? E o que mudou aqui com a chegada dessa gente toda?
+A_regex;ENT-2026-066;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-066;trab;perc;Ahã, entendi. E emprego, trabalho aqui no município, a senhora notou alguma mudança?
+A_regex;ENT-2026-066;saude;sem_campo;Ahã, entendi. E no posto de saúde ou no hospital, a senhora percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-066;seg;sem_campo;E a segurança, como que a senhora tá vendo a violência aqui hoje?
+A_regex;ENT-2026-066;seg;sem_campo;E o sítio, a senhora fica tranquila?
+A_regex;ENT-2026-066;dlt;sem_campo;Quais são os tipos de violência ou delitos mais comuns que a senhora tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-066;dem2;sem_campo;E o que a senhora acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-066;infra2;sem_campo;E a senhora acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-066;amb;sem_campo;Certo. E o meio ambiente? Como tá o ar, os rios, as matas?
+A_regex;ENT-2026-066;conh;sem_campo;Pra fechar, queria perguntar especificamente sobre a Mineradora Vale Dourado. A senhora conhece a empresa? Sabe com o que ela trabalha?
+A_regex;ENT-2026-066;emp;sem_campo;Certo. E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Lagoa Seca?
+A_regex;ENT-2026-066;dem3;sem_campo;Tem mais alguma coisa que a senhora queira deixar registrada, alguma sugestão?
+A_regex;ENT-2026-067;mun;gen;E qual é o município em que você mora?
+A_regex;ENT-2026-067;mig;sem_campo;Entendi. E quais foram as mudanças que você percebeu com a chegada desses trabalhadores?
+A_regex;ENT-2026-067;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-067;saude;sem_campo;Hum, entendi. E no posto de saúde ou no hospital, você percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-067;seg;sem_campo;Agora sobre segurança. Como você avalia a questão da segurança e da violência aqui na comunidade atualmente?
+A_regex;ENT-2026-067;dlt;sem_campo;Quais são os tipos de violência ou delitos mais comuns que você tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-067;dem2;sem_campo;E o que você acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-067;infra2;sem_campo;Certo. E você acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-067;conh;sem_campo;Entendi. Pra fechar, queria perguntar especificamente sobre a Mineradora Serras do Sul. Você conhece a empresa? Sabe com o que ela trabalha?
+A_regex;ENT-2026-067;emp;sem_campo;E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Vila do Carmo?
+A_regex;ENT-2026-067;dem3;sem_campo;Você tem mais alguma preocupação ou sugestão que gostaria de registrar sobre a mineradora?
+A_regex;ENT-2026-068;mun;gen;Ok. E qual é o município em que você mora?
+A_regex;ENT-2026-068;perc;cult;Entendido. Você notou a chegada de trabalhadores de outras regiões?
+A_regex;ENT-2026-068;mig;cult;Ok. Quais impactos você percebeu a partir da chegada desses trabalhadores?
+A_regex;ENT-2026-068;dem1;perc;Anotado. E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-068;saude;sem_campo;E no posto de saúde ou no hospital, você percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-068;seg;srv;Como você avalia a segurança e a violência na comunidade hoje?
+A_regex;ENT-2026-068;dlt;sem_campo;Quais são os tipos de violência ou delitos mais comuns que você tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-068;dem2;sem_campo;Entendido. E o que você acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-068;infra2;sem_campo;Entendido. E você acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-068;conh;sem_campo;Pra fechar, queria perguntar especificamente sobre a Mineradora Vale Dourado. Você conhece a empresa? Sabe com o que ela trabalha?
+A_regex;ENT-2026-068;emp;sem_campo;E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Rio Fundo?
+A_regex;ENT-2026-068;dem3;sem_campo;Gostaria de registrar mais alguma preocupação ou sugestão sobre a mineradora?
+A_regex;ENT-2026-069;mun;gen;Sei. E qual é o município em que a senhora mora?
+A_regex;ENT-2026-069;mun;gen;E a senhora trabalha com quê?
+A_regex;ENT-2026-069;perc;cult;Sei. Chegou muito trabalhador de fora? A senhora percebeu?
+A_regex;ENT-2026-069;perc;cult;E como é a convivência?
+A_regex;ENT-2026-069;mig;cult;Sei. E quais as mudanças que vieram com esses trabalhadores?
+A_regex;ENT-2026-069;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-069;trab;sem_campo;Entendi. E o trabalho aqui no município: a senhora notou alguma mudança nas oportunidades?
+A_regex;ENT-2026-069;trab;sem_campo;E alguém da sua família foi contratado?
+A_regex;ENT-2026-069;saude;sem_campo;Certo, obrigada. E no posto de saúde ou no hospital, a senhora percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-069;seg;srv;Tá bom. Sobre segurança e violência aqui na comunidade, como a senhora avalia hoje?
+A_regex;ENT-2026-069;seg;srv;E o que a senhora sente?
+A_regex;ENT-2026-069;dlt;sem_campo;Entendi. Quais são os tipos de violência ou delitos mais comuns que a senhora tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-069;dem2;sem_campo;E o que a senhora acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-069;infra2;sem_campo;Tá bom. E a senhora acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-069;conh;sem_campo;Pra fechar, queria perguntar especificamente sobre a Mineradora Horizonte do Norte. A senhora conhece a empresa? Sabe com o que ela trabalha
+A_regex;ENT-2026-069;emp;sem_campo;Entendi. E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Centro?
+A_regex;ENT-2026-069;dem3;sem_campo;Quer deixar mais alguma preocupação ou sugestão sobre a mineradora?
+A_regex;ENT-2026-070;mun;gen;E qual é o município em que o senhor mora?
+A_regex;ENT-2026-070;mun;gen;E o senhor trabalhava com o quê?
+A_regex;ENT-2026-070;cult;sem_campo;E aí, o senhor notou se mudou alguma coisa nas festas e nos costumes daqui nos últimos tempos?
+A_regex;ENT-2026-070;cult;sem_campo;O que a roda de conversa significa?
+A_regex;ENT-2026-070;perc;sem_campo;O senhor chegou a ver gente de fora chegando pra trabalhar na região?
+A_regex;ENT-2026-070;perc;sem_campo;E o que eles fazem aqui por perto?
+A_regex;ENT-2026-070;mig;sem_campo;E o que mudou aqui com a chegada dessa gente toda?
+A_regex;ENT-2026-070;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-070;trab;perc;Ahã, entendi. E emprego, trabalho aqui no município, o senhor notou alguma mudança?
+A_regex;ENT-2026-070;saude;sem_campo;Hum. E no posto de saúde ou no hospital, o senhor percebeu alguma sobrecarga por causa desse aumento da população?
+A_regex;ENT-2026-070;seg;sem_campo;E a segurança, como que o senhor tá vendo a violência aqui hoje?
+A_regex;ENT-2026-070;seg;sem_campo;E o senhor sente medo?
+A_regex;ENT-2026-070;dlt;sem_campo;Entendi. Quais são os tipos de violência ou delitos mais comuns que o senhor tem visto? E isso melhorou ou piorou nos últimos anos?
+A_regex;ENT-2026-070;dem2;sem_campo;E o que o senhor acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-070;infra2;sem_campo;E o senhor acha que a presença das empresas afeta esses recursos de infraestrutura?
+A_regex;ENT-2026-070;amb;sem_campo;E o meio ambiente? Como tá o ar, os rios, as matas?
+A_regex;ENT-2026-070;conh;sem_campo;Hum. Pra fechar, queria perguntar especificamente sobre a Mineradora Horizonte do Norte. O senhor conhece a empresa? Sabe com o que ela trab
+A_regex;ENT-2026-070;emp;sem_campo;E qual a sua percepção geral sobre ela? Quais são os efeitos positivos e negativos que ela trouxe pra Quilombo Fundo Verde?
+A_regex;ENT-2026-070;dem3;sem_campo;Tem mais alguma coisa que o senhor queira deixar registrada, alguma sugestão?
+A_regex;ENT-2026-071;mun;gen;Certo, obrigada. E qual é o município em que você mora?
+A_regex;ENT-2026-071;mun;gen;E vocês vivem de quê?
+A_regex;ENT-2026-071;cult;trad;E o que mudou nos costumes e nas festas de vocês?
+A_regex;ENT-2026-071;perc;trad;Muita gente nova chegou por aqui?
+A_regex;ENT-2026-071;perc;trad;E de onde eles vêm?
+A_regex;ENT-2026-071;mig;trad;E o que mudou com esse pessoal de fora?
+A_regex;ENT-2026-071;dem1;perc;E na sua opinião, o que poderia ser feito pra diminuir esses impactos da chegada dos trabalhadores de fora?
+A_regex;ENT-2026-071;trab;perc;E trabalho, apareceu mais emprego?
+A_regex;ENT-2026-071;saude;perc;O que mudou na saúde de vocês?
+A_regex;ENT-2026-071;srv;perc;E escola, creche e lixo, tá dando conta?
+A_regex;ENT-2026-071;seg;perc;E a segurança, como anda?
+A_regex;ENT-2026-071;seg;perc;E você tem medo?
+A_regex;ENT-2026-071;dlt;sem_campo;Que tipo de problema mais aparece, e tá melhor ou pior que antes?
+A_regex;ENT-2026-071;dem2;sem_campo;E o que você acha que poderia ser feito pra diminuir essa violência aqui?
+A_regex;ENT-2026-071;infra;sem_campo;Como anda a água de beber?
+A_regex;ENT-2026-071;infra2;sem_campo;E a empresa tem a ver com isso?
+A_regex;ENT-2026-071;amb;sem_campo;E como tá o ar, o rio e a mata?
+A_regex;ENT-2026-071;conh;sem_campo;E a Horizonte do Norte, vocês conhecem?
+A_regex;ENT-2026-071;emp;sem_campo;Pra fechar, o que a empresa trouxe de bom e de ruim pro Beira-Rio?
+A_regex;ENT-2026-071;dem3;sem_campo;Quer deixar alguma sugestão final?
+B_tfidf;ENT-2026-062;cult;mig;E o pessoal participa das festas ainda?
+B_tfidf;ENT-2026-065;seg;dlt;E o que ajudou ou piorou isso?
+B_tfidf;ENT-2026-069;mun;perc;E a senhora trabalha com quê?
+B_tfidf;ENT-2026-070;mun;perc;E o senhor trabalhava com o quê?
+B_tfidf;ENT-2026-071;infra2;infra;E a empresa tem a ver com isso?
+B_tfidf;ENT-2026-071;conh;sem_campo;E a Horizonte do Norte, vocês conhecem?
+B_tfidf;ENT-2026-071;emp;sem_campo;Pra fechar, o que a empresa trouxe de bom e de ruim pro Beira-Rio?

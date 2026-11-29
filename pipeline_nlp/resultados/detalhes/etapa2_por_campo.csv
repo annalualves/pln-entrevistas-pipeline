@@ -1,0 +1,181 @@
+﻿metodo;codigo;campo;certo;previsto;acertou;f1_palavras
+A_regras;ENT-2026-062;codigo_entrevista;ENT-2026-062;ENT-2026-062;1;1,000
+A_regras;ENT-2026-062;entrevistador;Camila Rocha;Camila Rocha;1;1,000
+A_regras;ENT-2026-062;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+A_regras;ENT-2026-062;nome_entrevistado;Valéria Cristina Nogueira;Valeria Cristina Nogueira;1;1,000
+A_regras;ENT-2026-062;idade;48;48;1;1,000
+A_regras;ENT-2026-062;genero;Feminino;Feminino;1;1,000
+A_regras;ENT-2026-062;municipio;Vale Alto das Minas;Vale Alto das Minas;1;1,000
+A_regras;ENT-2026-062;comunidade;Córrego Fundo;Córrego Fundo;1;1,000
+A_regras;ENT-2026-062;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-062;codigo_entrevista;ENT-2026-062;ENT-2026-062;1;1,000
+B_treinado;ENT-2026-062;entrevistador;Camila Rocha;Camila Rocha;1;1,000
+B_treinado;ENT-2026-062;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+B_treinado;ENT-2026-062;nome_entrevistado;Valéria Cristina Nogueira;Aqui;0;0,000
+B_treinado;ENT-2026-062;idade;48;48;1;1,000
+B_treinado;ENT-2026-062;genero;Feminino;Feminino;1;1,000
+B_treinado;ENT-2026-062;municipio;Vale Alto das Minas;Vale Alto das Minas;1;1,000
+B_treinado;ENT-2026-062;comunidade;Córrego Fundo;Córrego Fundo;1;1,000
+B_treinado;ENT-2026-062;cor_raca;Parda;Parda;1;1,000
+A_regras;ENT-2026-063;codigo_entrevista;ENT-2026-063;ENT-2026-063;1;1,000
+A_regras;ENT-2026-063;entrevistador;Lucas Andrade;Lucas Andrade;1;1,000
+A_regras;ENT-2026-063;empresa_alvo;Mineradora Serras do Sul S.A.;Mineradora Serras do Sul;1;1,000
+A_regras;ENT-2026-063;nome_entrevistado;Dalva Aparecida Teixeira;Dalva Aparecida Teixeira;1;1,000
+A_regras;ENT-2026-063;idade;58;58;1;1,000
+A_regras;ENT-2026-063;genero;Feminino;Feminino;1;1,000
+A_regras;ENT-2026-063;municipio;Ouro Verde das Minas;Ouro Verde das Minas;1;1,000
+A_regras;ENT-2026-063;comunidade;Vila do Carmo;Vila do Carmo;1;1,000
+A_regras;ENT-2026-063;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-063;codigo_entrevista;ENT-2026-063;ENT-2026-063;1;1,000
+B_treinado;ENT-2026-063;entrevistador;Lucas Andrade;Lucas Andrade;1;1,000
+B_treinado;ENT-2026-063;empresa_alvo;Mineradora Serras do Sul S.A.;Mineradora Serras do Sul;1;1,000
+B_treinado;ENT-2026-063;nome_entrevistado;Dalva Aparecida Teixeira;Dalva Aparecida Teixeira;1;1,000
+B_treinado;ENT-2026-063;idade;58;58;1;1,000
+B_treinado;ENT-2026-063;genero;Feminino;Feminino;1;1,000
+B_treinado;ENT-2026-063;municipio;Ouro Verde das Minas;Ouro Verde das Minas;1;1,000
+B_treinado;ENT-2026-063;comunidade;Vila do Carmo;Vila do Carmo;1;1,000
+B_treinado;ENT-2026-063;cor_raca;Parda;Amarela;0;0,000
+A_regras;ENT-2026-064;codigo_entrevista;ENT-2026-064;ENT-2026-064;1;1,000
+A_regras;ENT-2026-064;entrevistador;Patrícia Lima;Patrícia Lima;1;1,000
+A_regras;ENT-2026-064;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+A_regras;ENT-2026-064;nome_entrevistado;Geovane Luiz Prado;Geovane Luiz Prado;1;1,000
+A_regras;ENT-2026-064;idade;36;36;1;1,000
+A_regras;ENT-2026-064;genero;Masculino;Masculino;1;1,000
+A_regras;ENT-2026-064;municipio;Serra Dourada de Minas;Serra Dourada de Minas;1;1,000
+A_regras;ENT-2026-064;comunidade;Vila Nova;Vila Nova;1;1,000
+A_regras;ENT-2026-064;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-064;codigo_entrevista;ENT-2026-064;ENT-2026-064;1;1,000
+B_treinado;ENT-2026-064;entrevistador;Patrícia Lima;Patrícia Lima;1;1,000
+B_treinado;ENT-2026-064;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+B_treinado;ENT-2026-064;nome_entrevistado;Geovane Luiz Prado;Geovane Luiz Prado;1;1,000
+B_treinado;ENT-2026-064;idade;36;36;1;1,000
+B_treinado;ENT-2026-064;genero;Masculino;Masculino;1;1,000
+B_treinado;ENT-2026-064;municipio;Serra Dourada de Minas;Serra Dourada de Minas;1;1,000
+B_treinado;ENT-2026-064;comunidade;Vila Nova;Vila Nova;1;1,000
+B_treinado;ENT-2026-064;cor_raca;Parda;Parda;1;1,000
+A_regras;ENT-2026-065;codigo_entrevista;ENT-2026-065;ENT-2026-065;1;1,000
+A_regras;ENT-2026-065;entrevistador;Rafael Moreira;Rafael Moreira;1;1,000
+A_regras;ENT-2026-065;empresa_alvo;Mineradora Vale Dourado Ltda.;Mineradora Vale Dourado;1;1,000
+A_regras;ENT-2026-065;nome_entrevistado;Wellington Souza Andrade;Wellington Souza Andrade;1;1,000
+A_regras;ENT-2026-065;idade;40;40;1;1,000
+A_regras;ENT-2026-065;genero;Masculino;Masculino;1;1,000
+A_regras;ENT-2026-065;municipio;Campina do Vale das Minas;Campina do Vale das Minas;1;1,000
+A_regras;ENT-2026-065;comunidade;Rio Fundo;Rio Fundo;1;1,000
+A_regras;ENT-2026-065;cor_raca;Branca;Branca;1;1,000
+B_treinado;ENT-2026-065;codigo_entrevista;ENT-2026-065;ENT-2026-065;1;1,000
+B_treinado;ENT-2026-065;entrevistador;Rafael Moreira;Rafael Moreira;1;1,000
+B_treinado;ENT-2026-065;empresa_alvo;Mineradora Vale Dourado Ltda.;Mineradora Vale Dourado;1;1,000
+B_treinado;ENT-2026-065;nome_entrevistado;Wellington Souza Andrade;Wellington Souza Andrade;1;1,000
+B_treinado;ENT-2026-065;idade;40;40;1;1,000
+B_treinado;ENT-2026-065;genero;Masculino;Masculino;1;1,000
+B_treinado;ENT-2026-065;municipio;Campina do Vale das Minas;Campina do Vale das Minas;1;1,000
+B_treinado;ENT-2026-065;comunidade;Rio Fundo;Rio Fundo;1;1,000
+B_treinado;ENT-2026-065;cor_raca;Branca;Branca;1;1,000
+A_regras;ENT-2026-066;codigo_entrevista;ENT-2026-066;ENT-2026-066;1;1,000
+A_regras;ENT-2026-066;entrevistador;Camila Rocha;Camila Rocha;1;1,000
+A_regras;ENT-2026-066;empresa_alvo;Mineradora Vale Dourado Ltda.;Mineradora Vale Dourado;1;1,000
+A_regras;ENT-2026-066;nome_entrevistado;Teresinha de Jesus Almeida;Teresinha de Jesus Almeida;1;1,000
+A_regras;ENT-2026-066;idade;66;66;1;1,000
+A_regras;ENT-2026-066;genero;Feminino;Feminino;1;1,000
+A_regras;ENT-2026-066;municipio;Campina do Vale das Minas;Campina do Vale das Minas;1;1,000
+A_regras;ENT-2026-066;comunidade;Lagoa Seca;Lagoa Seca;1;1,000
+A_regras;ENT-2026-066;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-066;codigo_entrevista;ENT-2026-066;ENT-2026-066;1;1,000
+B_treinado;ENT-2026-066;entrevistador;Camila Rocha;Camila Rocha;1;1,000
+B_treinado;ENT-2026-066;empresa_alvo;Mineradora Vale Dourado Ltda.;Mineradora Vale Dourado;1;1,000
+B_treinado;ENT-2026-066;nome_entrevistado;Teresinha de Jesus Almeida;Teresinha de Jesus Almeida;1;1,000
+B_treinado;ENT-2026-066;idade;66;66;1;1,000
+B_treinado;ENT-2026-066;genero;Feminino;Feminino;1;1,000
+B_treinado;ENT-2026-066;municipio;Campina do Vale das Minas;Campina do Vale das Minas;1;1,000
+B_treinado;ENT-2026-066;comunidade;Lagoa Seca;Lagoa Seca;1;1,000
+B_treinado;ENT-2026-066;cor_raca;Parda;Parda;1;1,000
+A_regras;ENT-2026-067;codigo_entrevista;ENT-2026-067;ENT-2026-067;1;1,000
+A_regras;ENT-2026-067;entrevistador;Lucas Andrade;Lucas Andrade;1;1,000
+A_regras;ENT-2026-067;empresa_alvo;Mineradora Serras do Sul S.A.;Mineradora Serras do Sul;1;1,000
+A_regras;ENT-2026-067;nome_entrevistado;Bianca Oliveira Santos;Bianca Oliveira Santos;1;1,000
+A_regras;ENT-2026-067;idade;21;21;1;1,000
+A_regras;ENT-2026-067;genero;Feminino;Feminino;1;1,000
+A_regras;ENT-2026-067;municipio;Ouro Verde das Minas;Ouro Verde das Minas;1;1,000
+A_regras;ENT-2026-067;comunidade;Vila do Carmo;Vila do Carmo;1;1,000
+A_regras;ENT-2026-067;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-067;codigo_entrevista;ENT-2026-067;ENT-2026-067;1;1,000
+B_treinado;ENT-2026-067;entrevistador;Lucas Andrade;Lucas Andrade;1;1,000
+B_treinado;ENT-2026-067;empresa_alvo;Mineradora Serras do Sul S.A.;Mineradora Serras do Sul;1;1,000
+B_treinado;ENT-2026-067;nome_entrevistado;Bianca Oliveira Santos;Bianca Oliveira Santos;1;1,000
+B_treinado;ENT-2026-067;idade;21;21;1;1,000
+B_treinado;ENT-2026-067;genero;Feminino;Feminino;1;1,000
+B_treinado;ENT-2026-067;municipio;Ouro Verde das Minas;Ouro Verde das Minas;1;1,000
+B_treinado;ENT-2026-067;comunidade;Vila do Carmo;Vila do Carmo;1;1,000
+B_treinado;ENT-2026-067;cor_raca;Parda;Parda;1;1,000
+A_regras;ENT-2026-068;codigo_entrevista;ENT-2026-068;ENT-2026-068;1;1,000
+A_regras;ENT-2026-068;entrevistador;Rafael Moreira;Rafael Moreira;1;1,000
+A_regras;ENT-2026-068;empresa_alvo;Mineradora Vale Dourado Ltda.;Mineradora Vale Dourado;1;1,000
+A_regras;ENT-2026-068;nome_entrevistado;Everton Duarte Campos;Everton Duarte Campos;1;1,000
+A_regras;ENT-2026-068;idade;35;35;1;1,000
+A_regras;ENT-2026-068;genero;Masculino;Masculino;1;1,000
+A_regras;ENT-2026-068;municipio;Campina do Vale das Minas;Campina do Vale das Minas;1;1,000
+A_regras;ENT-2026-068;comunidade;Rio Fundo;Rio Fundo;1;1,000
+A_regras;ENT-2026-068;cor_raca;Branca;Branca;1;1,000
+B_treinado;ENT-2026-068;codigo_entrevista;ENT-2026-068;ENT-2026-068;1;1,000
+B_treinado;ENT-2026-068;entrevistador;Rafael Moreira;Rafael Moreira;1;1,000
+B_treinado;ENT-2026-068;empresa_alvo;Mineradora Vale Dourado Ltda.;Mineradora Vale Dourado;1;1,000
+B_treinado;ENT-2026-068;nome_entrevistado;Everton Duarte Campos;Everton Duarte Campos;1;1,000
+B_treinado;ENT-2026-068;idade;35;35;1;1,000
+B_treinado;ENT-2026-068;genero;Masculino;Masculino;1;1,000
+B_treinado;ENT-2026-068;municipio;Campina do Vale das Minas;Campina do Vale das Minas;1;1,000
+B_treinado;ENT-2026-068;comunidade;Rio Fundo;Rio Fundo;1;1,000
+B_treinado;ENT-2026-068;cor_raca;Branca;Branca;1;1,000
+A_regras;ENT-2026-069;codigo_entrevista;ENT-2026-069;ENT-2026-069;1;1,000
+A_regras;ENT-2026-069;entrevistador;Patrícia Lima;Patrícia Lima;1;1,000
+A_regras;ENT-2026-069;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+A_regras;ENT-2026-069;nome_entrevistado;Neuza Maria Ribeiro;Neuza Maria Ribeiro;1;1,000
+A_regras;ENT-2026-069;idade;54;54;1;1,000
+A_regras;ENT-2026-069;genero;Feminino;Feminino;1;1,000
+A_regras;ENT-2026-069;municipio;Serra Dourada de Minas;Serra Dourada de Minas;1;1,000
+A_regras;ENT-2026-069;comunidade;Centro;Centro;1;1,000
+A_regras;ENT-2026-069;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-069;codigo_entrevista;ENT-2026-069;ENT-2026-069;1;1,000
+B_treinado;ENT-2026-069;entrevistador;Patrícia Lima;Patrícia Lima;1;1,000
+B_treinado;ENT-2026-069;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+B_treinado;ENT-2026-069;nome_entrevistado;Neuza Maria Ribeiro;Neuza Maria Ribeiro;1;1,000
+B_treinado;ENT-2026-069;idade;54;54;1;1,000
+B_treinado;ENT-2026-069;genero;Feminino;Feminino;1;1,000
+B_treinado;ENT-2026-069;municipio;Serra Dourada de Minas;Serra Dourada de Minas;1;1,000
+B_treinado;ENT-2026-069;comunidade;Centro;Centro;1;1,000
+B_treinado;ENT-2026-069;cor_raca;Parda;Parda;1;1,000
+A_regras;ENT-2026-070;codigo_entrevista;ENT-2026-070;ENT-2026-070;1;1,000
+A_regras;ENT-2026-070;entrevistador;Camila Rocha;Camila Rocha;1;1,000
+A_regras;ENT-2026-070;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+A_regras;ENT-2026-070;nome_entrevistado;Aristides dos Santos Rocha;Aristides dos Santos Rocha;1;1,000
+A_regras;ENT-2026-070;idade;71;71;1;1,000
+A_regras;ENT-2026-070;genero;Masculino;Masculino;1;1,000
+A_regras;ENT-2026-070;municipio;Vale Alto das Minas;Vale Alto das Minas;1;1,000
+A_regras;ENT-2026-070;comunidade;Quilombo Fundo Verde;Quilombo Fundo Verde;1;1,000
+A_regras;ENT-2026-070;cor_raca;Preta;Preta;1;1,000
+B_treinado;ENT-2026-070;codigo_entrevista;ENT-2026-070;ENT-2026-070;1;1,000
+B_treinado;ENT-2026-070;entrevistador;Camila Rocha;Camila Rocha;1;1,000
+B_treinado;ENT-2026-070;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+B_treinado;ENT-2026-070;nome_entrevistado;Aristides dos Santos Rocha;Aristides dos Santos Rocha;1;1,000
+B_treinado;ENT-2026-070;idade;71;71;1;1,000
+B_treinado;ENT-2026-070;genero;Masculino;Masculino;1;1,000
+B_treinado;ENT-2026-070;municipio;Vale Alto das Minas;Vale Alto das Minas;1;1,000
+B_treinado;ENT-2026-070;comunidade;Quilombo Fundo Verde;Quilombo Fundo Verde;1;1,000
+B_treinado;ENT-2026-070;cor_raca;Preta;Amarela;0;0,000
+A_regras;ENT-2026-071;codigo_entrevista;ENT-2026-071;ENT-2026-071;1;1,000
+A_regras;ENT-2026-071;entrevistador;Patrícia Lima;Patrícia Lima;1;1,000
+A_regras;ENT-2026-071;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+A_regras;ENT-2026-071;nome_entrevistado;Cláudia Regina Fonseca;Cláudia Regina Fonseca;1;1,000
+A_regras;ENT-2026-071;idade;38;38;1;1,000
+A_regras;ENT-2026-071;genero;Feminino;Feminino;1;1,000
+A_regras;ENT-2026-071;municipio;Ribeirão Fundo das Minas;Ribeirão Fundo das Minas;1;1,000
+A_regras;ENT-2026-071;comunidade;Beira-Rio;Beira-Rio;1;1,000
+A_regras;ENT-2026-071;cor_raca;Parda;Parda;1;1,000
+B_treinado;ENT-2026-071;codigo_entrevista;ENT-2026-071;ENT-2026-071;1;1,000
+B_treinado;ENT-2026-071;entrevistador;Patrícia Lima;Patrícia Lima;1;1,000
+B_treinado;ENT-2026-071;empresa_alvo;Mineradora Horizonte do Norte S.A.;Mineradora Horizonte do Norte;1;1,000
+B_treinado;ENT-2026-071;nome_entrevistado;Cláudia Regina Fonseca;Cláudia Regina Fonseca;1;1,000
+B_treinado;ENT-2026-071;idade;38;38;1;1,000
+B_treinado;ENT-2026-071;genero;Feminino;Feminino;1;1,000
+B_treinado;ENT-2026-071;municipio;Ribeirão Fundo das Minas;Ribeirão Fundo das Minas;1;1,000
+B_treinado;ENT-2026-071;comunidade;Beira-Rio;Beira-Rio;1;1,000
+B_treinado;ENT-2026-071;cor_raca;Parda;Parda;1;1,000

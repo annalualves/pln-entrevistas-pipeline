@@ -1,0 +1,55 @@
+﻿metodo;codigo_entrevista;campo;tipo;codigo;rotulo
+A_regras;ENT-2026-062;efeitos_negativos_mineradora;faltou;N2;Sobrecarga do sistema de saúde
+A_regras;ENT-2026-062;demandas_comunidade;faltou;R5;Pavimentação e controle de poeira nas vias
+B_parecenca;ENT-2026-062;impactos_migracao;a_mais;M13;Imprudência no trânsito
+B_parecenca;ENT-2026-062;delitos_mais_comuns;a_mais;D5;Agressões com arma branca
+B_parecenca;ENT-2026-062;impactos_ambientais_saude;faltou;A2;Problemas respiratórios
+B_parecenca;ENT-2026-062;efeitos_negativos_mineradora;faltou;N2;Sobrecarga do sistema de saúde
+B_parecenca;ENT-2026-062;demandas_comunidade;faltou;R5;Pavimentação e controle de poeira nas vias
+B_parecenca;ENT-2026-062;demandas_comunidade;faltou;R6;Apoio ao posto de saúde
+B_parecenca;ENT-2026-063;delitos_mais_comuns;a_mais;D5;Agressões com arma branca
+B_parecenca;ENT-2026-063;demandas_comunidade;faltou;R6;Apoio ao posto de saúde
+A_regras;ENT-2026-064;impactos_migracao;faltou;M8;Brigas e desordem em bares
+A_regras;ENT-2026-064;efeitos_negativos_mineradora;a_mais;N8;Ruído e explosões
+B_parecenca;ENT-2026-064;impactos_migracao;a_mais;M4;Aumento do custo de vida
+B_parecenca;ENT-2026-064;impactos_migracao;a_mais;M7;Consumo excessivo de álcool
+B_parecenca;ENT-2026-064;delitos_mais_comuns;a_mais;D5;Agressões com arma branca
+B_parecenca;ENT-2026-064;delitos_mais_comuns;faltou;D1;Furtos e roubos de bens
+B_parecenca;ENT-2026-064;impactos_ambientais_saude;faltou;A1;Poeira e poluição do ar
+B_parecenca;ENT-2026-064;demandas_comunidade;a_mais;R6;Apoio ao posto de saúde
+A_regras;ENT-2026-065;impactos_migracao;faltou;M2;Renda extra com aluguel de imóveis
+A_regras;ENT-2026-065;sobrecarga_outros_servicos;a_mais;S2;Transporte coletivo ou escolar
+A_regras;ENT-2026-065;sobrecarga_outros_servicos;faltou;S4;Escolas
+A_regras;ENT-2026-065;demandas_comunidade;faltou;R3;Contratação prioritária de mão de obra local
+B_parecenca;ENT-2026-065;impactos_migracao;faltou;M2;Renda extra com aluguel de imóveis
+B_parecenca;ENT-2026-065;sobrecarga_outros_servicos;faltou;S4;Escolas
+B_parecenca;ENT-2026-065;impactos_ambientais_saude;faltou;A2;Problemas respiratórios
+B_parecenca;ENT-2026-065;efeitos_positivos_mineradora;faltou;P3;Arrecadação de impostos municipais
+B_parecenca;ENT-2026-065;demandas_comunidade;a_mais;R5;Pavimentação e controle de poeira nas vias
+B_parecenca;ENT-2026-065;demandas_comunidade;a_mais;R9;Canal permanente de diálogo com a comunidade
+A_regras;ENT-2026-066;delitos_mais_comuns;faltou;D1;Furtos e roubos de bens
+B_parecenca;ENT-2026-066;impactos_ambientais_saude;faltou;A7;Prejuízo à agricultura e apicultura
+B_parecenca;ENT-2026-066;efeitos_negativos_mineradora;faltou;N11;Prejuízo à agricultura e apicultura
+A_regras;ENT-2026-067;impactos_migracao;faltou;M7;Consumo excessivo de álcool
+B_parecenca;ENT-2026-067;sobrecarga_outros_servicos;faltou;S6;Assistência social
+B_parecenca;ENT-2026-067;impactos_ambientais_saude;faltou;A2;Problemas respiratórios
+B_parecenca;ENT-2026-067;efeitos_positivos_mineradora;faltou;P5;Qualificação profissional
+A_regras;ENT-2026-068;impactos_migracao;faltou;M1;Aquecimento do comércio e serviços locais
+A_regras;ENT-2026-068;efeitos_negativos_mineradora;faltou;N3;Destruição de vias e calçamento
+B_parecenca;ENT-2026-068;impactos_migracao;faltou;M1;Aquecimento do comércio e serviços locais
+B_parecenca;ENT-2026-068;efeitos_negativos_mineradora;faltou;N3;Destruição de vias e calçamento
+B_parecenca;ENT-2026-068;demandas_comunidade;a_mais;R9;Canal permanente de diálogo com a comunidade
+B_parecenca;ENT-2026-068;demandas_comunidade;faltou;R10;Qualificação profissional para jovens locais
+B_parecenca;ENT-2026-069;impactos_migracao;a_mais;M13;Imprudência no trânsito
+B_parecenca;ENT-2026-069;efeitos_negativos_mineradora;a_mais;N9;Degradação ambiental geral
+B_parecenca;ENT-2026-069;demandas_comunidade;a_mais;R11;Ações educativas de integração com a comunidade
+A_regras;ENT-2026-070;efeitos_negativos_mineradora;faltou;N13;Falta de diálogo e transparência
+B_parecenca;ENT-2026-070;sobrecarga_outros_servicos;faltou;S1;Coleta de lixo
+B_parecenca;ENT-2026-070;impactos_ambientais_saude;faltou;A2;Problemas respiratórios
+B_parecenca;ENT-2026-070;efeitos_negativos_mineradora;faltou;N13;Falta de diálogo e transparência
+A_regras;ENT-2026-071;impactos_migracao;faltou;M12;Escassez de mão de obra rural
+B_parecenca;ENT-2026-071;impactos_migracao;a_mais;M3;Aumento dos aluguéis
+B_parecenca;ENT-2026-071;impactos_migracao;a_mais;M8;Brigas e desordem em bares
+B_parecenca;ENT-2026-071;delitos_mais_comuns;a_mais;D5;Agressões com arma branca
+B_parecenca;ENT-2026-071;demandas_comunidade;a_mais;R3;Contratação prioritária de mão de obra local
+B_parecenca;ENT-2026-071;demandas_comunidade;faltou;R10;Qualificação profissional para jovens locais

@@ -1,0 +1,4 @@
+﻿grupo;metodo;entrada;cobertura;fidelidade;rouge1;rougeL
+10 entrevistas de teste;A: frases;gabarito;1,000;1,000;;
+10 entrevistas de teste;A: frases;pipeline;0,893;1,000;;
+10 entrevistas de teste;B: Ollama llama3;gabarito;1,000;1,000;;

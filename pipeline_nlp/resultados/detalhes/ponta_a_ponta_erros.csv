@@ -1,0 +1,193 @@
+﻿configuracao;codigo;campo;certo;previsto
+regras;ENT-2026-062;sobrecarga_saude;True;
+regras;ENT-2026-062;percepcao_violencia;Piorou;
+regras;ENT-2026-062;conhece_mineradora;True;
+regras;ENT-2026-062;sentimento_geral_empresa;Misto;
+regras;ENT-2026-062;impactos_migracao;"M1;M3;M9";
+regras;ENT-2026-062;delitos_mais_comuns;"D1;D4";
+regras;ENT-2026-062;impactos_ambientais_saude;"A1;A2";
+regras;ENT-2026-062;efeitos_positivos_mineradora;"P1;P2";
+regras;ENT-2026-062;efeitos_negativos_mineradora;"N1;N2;N8";
+regras;ENT-2026-062;demandas_comunidade;"R1;R5;R6";
+regras;ENT-2026-062;mudanca_praticas_culturais;mudou muito assim a comunidade [inaudível] o pessoal não senta mais na calçada porque tem muito caminhão e poera;
+regras;ENT-2026-062;impacto_oportunidades_trabalho;pra quem tem a carteira e o curso tem vaga mas pra mulhé quase nada [inaudível] a limpeza paga muito pouco;
+modelos;ENT-2026-062;nome_entrevistado;Valéria Cristina Nogueira;Aqui
+modelos;ENT-2026-062;impactos_migracao;"M1;M3;M9";"M1;M13;M3;M9"
+modelos;ENT-2026-062;delitos_mais_comuns;"D1;D4";"D1;D4;D5"
+modelos;ENT-2026-062;impactos_ambientais_saude;"A1;A2";A1
+modelos;ENT-2026-062;efeitos_negativos_mineradora;"N1;N2;N8";"N1;N8"
+modelos;ENT-2026-062;demandas_comunidade;"R1;R5;R6";R1
+modelos;ENT-2026-062;mudanca_praticas_culturais;mudou muito assim a comunidade [inaudível] o pessoal não senta mais na calçada porque tem muito caminhão e poera;gente ah ah mudou muito assim a comunidade [inaudível] o pessoal não senta mais na calçada porque tem muito caminhão e p
+melhor;ENT-2026-062;sentimento_geral_empresa;Misto;Negativo
+melhor;ENT-2026-062;efeitos_negativos_mineradora;"N1;N2;N8";"N1;N8"
+melhor;ENT-2026-062;demandas_comunidade;"R1;R5;R6";"R1;R6"
+melhor;ENT-2026-062;mudanca_praticas_culturais;mudou muito assim a comunidade [inaudível] o pessoal não senta mais na calçada porque tem muito caminhão e poera;ah ah mudou muito assim a comunidade [inaudível] o pessoal não senta mais na calçada porque tem muito caminhão e poera
+regras;ENT-2026-063;sobrecarga_saude;True;
+regras;ENT-2026-063;percepcao_violencia;Piorou;
+regras;ENT-2026-063;conhece_mineradora;True;
+regras;ENT-2026-063;sentimento_geral_empresa;Negativo;
+regras;ENT-2026-063;impactos_migracao;"M3;M4;M7;M8";
+regras;ENT-2026-063;delitos_mais_comuns;"D1;D4;D7";
+regras;ENT-2026-063;efeitos_positivos_mineradora;P1;
+regras;ENT-2026-063;efeitos_negativos_mineradora;"N1;N2;N4";
+regras;ENT-2026-063;demandas_comunidade;"R1;R2;R4;R6";
+modelos;ENT-2026-063;cor_raca;Parda;Amarela
+modelos;ENT-2026-063;delitos_mais_comuns;"D1;D4;D7";"D1;D4;D5;D7"
+modelos;ENT-2026-063;demandas_comunidade;"R1;R2;R4;R6";"R1;R2;R4"
+regras;ENT-2026-064;codigo_entrevista;ENT-2026-064;
+regras;ENT-2026-064;entrevistador;Patrícia Lima;
+regras;ENT-2026-064;empresa_alvo;Mineradora Horizonte do Norte S.A.;
+regras;ENT-2026-064;nome_entrevistado;Geovane Luiz Prado;
+regras;ENT-2026-064;idade;36;
+regras;ENT-2026-064;genero;Masculino;
+regras;ENT-2026-064;municipio;Serra Dourada de Minas;
+regras;ENT-2026-064;comunidade;Vila Nova;
+regras;ENT-2026-064;cor_raca;Parda;
+regras;ENT-2026-064;comunidade_tradicional;Não;Não abordado
+regras;ENT-2026-064;percebeu_trabalhadores_fora;True;
+regras;ENT-2026-064;sobrecarga_saude;True;
+regras;ENT-2026-064;percepcao_violencia;Piorou;
+regras;ENT-2026-064;conhece_mineradora;True;
+regras;ENT-2026-064;sentimento_geral_empresa;Misto;
+regras;ENT-2026-064;impactos_migracao;"M1;M3;M8";
+regras;ENT-2026-064;sobrecarga_outros_servicos;"S2;S3";
+regras;ENT-2026-064;delitos_mais_comuns;"D1;D4;D9";
+regras;ENT-2026-064;impactos_ambientais_saude;"A1;A3";
+regras;ENT-2026-064;efeitos_positivos_mineradora;"P1;P2;P3";
+regras;ENT-2026-064;efeitos_negativos_mineradora;"N1;N3;N5";
+regras;ENT-2026-064;demandas_comunidade;"R3;R5;R9";
+regras;ENT-2026-064;mudanca_praticas_culturais;A cidade cresceu e os eventos esportivos aumentaram, mas o costume de se visitar entre vizinhos diminuiu.;
+regras;ENT-2026-064;impacto_oportunidades_trabalho;Abriu vaga pra soldador e motorista na empresa. O comércio local também contratou mais gente nos fins de semana.;
+regras;ENT-2026-064;qualidade_agua_esgoto;A água é de poço e tá estável, mas a estrada de terra levanta muita poeira. O esgoto ainda é fossa e as ruas têm muito b;
+modelos;ENT-2026-064;percebeu_trabalhadores_fora;True;False
+modelos;ENT-2026-064;sentimento_geral_empresa;Misto;Negativo
+modelos;ENT-2026-064;impactos_migracao;"M1;M3;M8";"M1;M3;M4;M7;M8"
+modelos;ENT-2026-064;delitos_mais_comuns;"D1;D4;D9";"D4;D5;D9"
+modelos;ENT-2026-064;impactos_ambientais_saude;"A1;A3";A3
+modelos;ENT-2026-064;demandas_comunidade;"R3;R5;R9";"R3;R5;R6;R9"
+melhor;ENT-2026-064;sentimento_geral_empresa;Misto;Negativo
+melhor;ENT-2026-064;impactos_migracao;"M1;M3;M8";"M1;M3"
+melhor;ENT-2026-064;efeitos_negativos_mineradora;"N1;N3;N5";"N1;N3;N5;N8"
+regras;ENT-2026-065;sobrecarga_saude;True;
+regras;ENT-2026-065;percepcao_violencia;Piorou;
+regras;ENT-2026-065;conhece_mineradora;True;
+regras;ENT-2026-065;sentimento_geral_empresa;Misto;
+regras;ENT-2026-065;impactos_migracao;"M1;M2;M3;M4";
+regras;ENT-2026-065;sobrecarga_outros_servicos;"S1;S4";"S1;S2"
+regras;ENT-2026-065;delitos_mais_comuns;"D1;D3";
+regras;ENT-2026-065;efeitos_positivos_mineradora;"P1;P2;P3;P4";
+regras;ENT-2026-065;efeitos_negativos_mineradora;"N1;N2;N8";
+regras;ENT-2026-065;demandas_comunidade;"R10;R13;R2;R3";
+modelos;ENT-2026-065;percebeu_trabalhadores_fora;True;False
+modelos;ENT-2026-065;sentimento_geral_empresa;Misto;Negativo
+modelos;ENT-2026-065;impactos_migracao;"M1;M2;M3;M4";"M1;M3;M4"
+modelos;ENT-2026-065;sobrecarga_outros_servicos;"S1;S4";S1
+modelos;ENT-2026-065;delitos_mais_comuns;"D1;D3";"D1;D2;D3"
+modelos;ENT-2026-065;impactos_ambientais_saude;"A1;A2;A5";"A1;A5"
+modelos;ENT-2026-065;efeitos_positivos_mineradora;"P1;P2;P3;P4";"P1;P2;P4"
+modelos;ENT-2026-065;demandas_comunidade;"R10;R13;R2;R3";"R10;R13;R2;R3;R5;R9"
+melhor;ENT-2026-065;impactos_migracao;"M1;M2;M3;M4";"M1;M3;M4"
+melhor;ENT-2026-065;sobrecarga_outros_servicos;"S1;S4";"S1;S2"
+melhor;ENT-2026-065;demandas_comunidade;"R10;R13;R2;R3";"R10;R13;R2"
+regras;ENT-2026-066;percebeu_trabalhadores_fora;False;True
+regras;ENT-2026-066;sobrecarga_saude;False;
+regras;ENT-2026-066;percepcao_violencia;Sem mudança;
+regras;ENT-2026-066;conhece_mineradora;True;
+regras;ENT-2026-066;sentimento_geral_empresa;Negativo;
+regras;ENT-2026-066;delitos_mais_comuns;D1;
+regras;ENT-2026-066;impactos_ambientais_saude;"A1;A3;A7";
+regras;ENT-2026-066;efeitos_negativos_mineradora;"N1;N11;N5;N6";
+regras;ENT-2026-066;demandas_comunidade;"R13;R14;R8";
+regras;ENT-2026-066;mudanca_praticas_culturais;Aqui no sítio quase nada mudô nas festa e nos costume, né, fia. Só o movimento de caminhão na estrada, que levanta uma p;
+regras;ENT-2026-066;impacto_oportunidades_trabalho;Num conheço ninguém daqui que arrumô emprego na mineração. O povo da roça continua do memo jeito, só que a lavoura sofre;
+modelos;ENT-2026-066;impactos_ambientais_saude;"A1;A3;A7";"A1;A3"
+modelos;ENT-2026-066;efeitos_negativos_mineradora;"N1;N11;N5;N6";"N1;N5;N6"
+melhor;ENT-2026-066;delitos_mais_comuns;D1;
+regras;ENT-2026-067;sobrecarga_saude;True;
+regras;ENT-2026-067;percepcao_violencia;Piorou;
+regras;ENT-2026-067;conhece_mineradora;True;
+regras;ENT-2026-067;sentimento_geral_empresa;Negativo;
+regras;ENT-2026-067;impactos_migracao;"M11;M4;M7;M8";
+regras;ENT-2026-067;delitos_mais_comuns;"D1;D10;D2;D6;D7";
+regras;ENT-2026-067;efeitos_positivos_mineradora;"P1;P5";
+regras;ENT-2026-067;efeitos_negativos_mineradora;"N1;N2;N4";
+regras;ENT-2026-067;demandas_comunidade;"R10;R2;R4";
+modelos;ENT-2026-067;sentimento_geral_empresa;Negativo;Misto
+modelos;ENT-2026-067;sobrecarga_outros_servicos;"S1;S5;S6";"S1;S5"
+modelos;ENT-2026-067;impactos_ambientais_saude;"A1;A2;A9";"A1;A9"
+modelos;ENT-2026-067;efeitos_positivos_mineradora;"P1;P5";P1
+melhor;ENT-2026-067;sentimento_geral_empresa;Negativo;Misto
+melhor;ENT-2026-067;impactos_migracao;"M11;M4;M7;M8";"M11;M4;M8"
+regras;ENT-2026-068;sobrecarga_saude;False;
+regras;ENT-2026-068;percepcao_violencia;Sem mudança;
+regras;ENT-2026-068;conhece_mineradora;True;
+regras;ENT-2026-068;sentimento_geral_empresa;Positivo;
+regras;ENT-2026-068;impactos_migracao;"M1;M2";
+regras;ENT-2026-068;delitos_mais_comuns;D1;
+regras;ENT-2026-068;efeitos_positivos_mineradora;"P1;P2;P3;P5;P6";
+regras;ENT-2026-068;efeitos_negativos_mineradora;"N1;N3";
+regras;ENT-2026-068;demandas_comunidade;"R10;R3;R5";
+modelos;ENT-2026-068;sentimento_geral_empresa;Positivo;Misto
+modelos;ENT-2026-068;impactos_migracao;"M1;M2";M2
+modelos;ENT-2026-068;efeitos_negativos_mineradora;"N1;N3";N1
+modelos;ENT-2026-068;demandas_comunidade;"R10;R3;R5";"R3;R5;R9"
+melhor;ENT-2026-068;impactos_migracao;"M1;M2";M2
+melhor;ENT-2026-068;efeitos_negativos_mineradora;"N1;N3";N1
+regras;ENT-2026-069;sobrecarga_saude;True;
+regras;ENT-2026-069;percepcao_violencia;Sem mudança;
+regras;ENT-2026-069;conhece_mineradora;True;
+regras;ENT-2026-069;sentimento_geral_empresa;Misto;
+regras;ENT-2026-069;impactos_migracao;"M1;M3;M9";
+regras;ENT-2026-069;delitos_mais_comuns;D1;
+regras;ENT-2026-069;efeitos_positivos_mineradora;"P1;P3;P4";
+regras;ENT-2026-069;efeitos_negativos_mineradora;"N1;N2;N3";
+regras;ENT-2026-069;demandas_comunidade;"R5;R6;R9";
+regras;ENT-2026-069;impacto_oportunidades_trabalho;Apareceu emprego pra quem tem estudo, mas o aluguel e os trem ficaram mais cara, aí o ganho some.;
+modelos;ENT-2026-069;impactos_migracao;"M1;M3;M9";"M1;M13;M3;M9"
+modelos;ENT-2026-069;efeitos_negativos_mineradora;"N1;N2;N3";"N1;N2;N3;N9"
+modelos;ENT-2026-069;demandas_comunidade;"R5;R6;R9";"R11;R5;R6;R9"
+regras;ENT-2026-070;sobrecarga_saude;True;
+regras;ENT-2026-070;percepcao_violencia;Piorou;
+regras;ENT-2026-070;conhece_mineradora;True;
+regras;ENT-2026-070;sentimento_geral_empresa;Negativo;
+regras;ENT-2026-070;impactos_migracao;"M1;M10;M3";
+regras;ENT-2026-070;delitos_mais_comuns;"D1;D3;D9";
+regras;ENT-2026-070;impactos_ambientais_saude;"A1;A2;A3;A5";
+regras;ENT-2026-070;efeitos_positivos_mineradora;P1;
+regras;ENT-2026-070;efeitos_negativos_mineradora;"N1;N10;N13;N5;N7";
+regras;ENT-2026-070;demandas_comunidade;"R14;R15;R5;R8;R9";
+regras;ENT-2026-070;mudanca_praticas_culturais;Nosso povo sempre fez a festa de Nossa Senhora do Rosário e a roda de prosa dos mais velho, mas as terra de uso comum fo;
+regras;ENT-2026-070;impacto_oportunidades_trabalho;Os rapaz foram contratado por pouco tempo, e e os velho que nem eu ficaram sem nada. A roça perdeu os braço.;
+modelos;ENT-2026-070;cor_raca;Preta;Amarela
+modelos;ENT-2026-070;sobrecarga_saude;True;False
+modelos;ENT-2026-070;sobrecarga_outros_servicos;"S1;S2";S2
+modelos;ENT-2026-070;impactos_ambientais_saude;"A1;A2;A3;A5";"A1;A3;A5"
+modelos;ENT-2026-070;efeitos_negativos_mineradora;"N1;N10;N13;N5;N7";"N1;N10;N5;N7"
+melhor;ENT-2026-070;efeitos_negativos_mineradora;"N1;N10;N13;N5;N7";"N1;N10;N5;N7"
+regras;ENT-2026-071;sobrecarga_saude;True;
+regras;ENT-2026-071;percepcao_violencia;Piorou;
+regras;ENT-2026-071;conhece_mineradora;True;
+regras;ENT-2026-071;sentimento_geral_empresa;Negativo;
+regras;ENT-2026-071;impactos_migracao;"M1;M12;M4;M9";
+regras;ENT-2026-071;sobrecarga_outros_servicos;"S1;S3";
+regras;ENT-2026-071;delitos_mais_comuns;"D1;D4;D6";
+regras;ENT-2026-071;impactos_ambientais_saude;"A1;A3;A4";
+regras;ENT-2026-071;efeitos_positivos_mineradora;"P1;P2";
+regras;ENT-2026-071;efeitos_negativos_mineradora;"N1;N5;N6;N8";
+regras;ENT-2026-071;demandas_comunidade;"R10;R14;R8;R9";
+regras;ENT-2026-071;mudanca_praticas_culturais;A festa do Divino e a pesca em grupo foram acabano. Hoje os menino nem sabe mais pescá porque o rio tá sujo, uai.;
+regras;ENT-2026-071;impacto_oportunidades_trabalho;Os homem foram trabalhá nas barcaça e ficou faltando gente pra roça e pra pesca. Mulher só arruma diária.;
+regras;ENT-2026-071;qualidade_agua_esgoto;O rio tá turvo e os pexe sumiram. A água de beber vem do poço, às vez com cheiro, e o esgoto vai direto na fossa.;
+modelos;ENT-2026-071;comunidade_tradicional;Ribeirinho;Geraizeiro
+modelos;ENT-2026-071;conhece_mineradora;True;
+modelos;ENT-2026-071;sentimento_geral_empresa;Negativo;
+modelos;ENT-2026-071;impactos_migracao;"M1;M12;M4;M9";"M1;M12;M3;M4;M8;M9"
+modelos;ENT-2026-071;delitos_mais_comuns;"D1;D4;D6";"D1;D4;D5;D6"
+modelos;ENT-2026-071;efeitos_positivos_mineradora;"P1;P2";
+modelos;ENT-2026-071;efeitos_negativos_mineradora;"N1;N5;N6;N8";
+modelos;ENT-2026-071;demandas_comunidade;"R10;R14;R8;R9";"R14;R3;R8;R9"
+melhor;ENT-2026-071;conhece_mineradora;True;
+melhor;ENT-2026-071;sentimento_geral_empresa;Negativo;
+melhor;ENT-2026-071;impactos_migracao;"M1;M12;M4;M9";"M1;M4;M9"
+melhor;ENT-2026-071;efeitos_positivos_mineradora;"P1;P2";
+melhor;ENT-2026-071;efeitos_negativos_mineradora;"N1;N5;N6;N8";

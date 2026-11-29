@@ -1,0 +1,12 @@
+﻿metodo;codigo;campo;certo;previsto
+A_regras;ENT-2026-062;sentimento_geral_empresa;Misto;Negativo
+A_regras;ENT-2026-064;sentimento_geral_empresa;Misto;Negativo
+B_treinado;ENT-2026-064;percebeu_trabalhadores_fora;True;False
+B_treinado;ENT-2026-064;sentimento_geral_empresa;Misto;Negativo
+B_treinado;ENT-2026-065;percebeu_trabalhadores_fora;True;False
+B_treinado;ENT-2026-065;sentimento_geral_empresa;Misto;Negativo
+A_regras;ENT-2026-067;sentimento_geral_empresa;Negativo;Misto
+B_treinado;ENT-2026-067;sentimento_geral_empresa;Negativo;Misto
+B_treinado;ENT-2026-068;sentimento_geral_empresa;Positivo;Misto
+B_treinado;ENT-2026-070;sobrecarga_saude;True;False
+B_treinado;ENT-2026-071;comunidade_tradicional;Ribeirinho;Geraizeiro

@@ -1,0 +1,7 @@
+# Dependências do projeto (Python 3.9 ou superior)
+python-docx>=1.1
+openpyxl>=3.1
+matplotlib>=3.8
+
+# OPCIONAL: só para o relatório com LLM local (método B da etapa 6). Exige também o Ollama instalado (ver README).
+# ollama>=0.3

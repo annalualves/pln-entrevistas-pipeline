@@ -1,0 +1,125 @@
+﻿metodo;campo;codigo;rotulo;n_gabarito;acertos;a_mais;faltaram;f1
+A_regras;impactos_migracao;M3;Aumento dos aluguéis;6;6;0;0;1,000
+A_regras;impactos_migracao;M9;Ruído e som alto;3;3;0;0;1,000
+A_regras;impactos_migracao;M1;Aquecimento do comércio e serviços locais;7;6;0;1;0,923
+A_regras;impactos_migracao;M4;Aumento do custo de vida;4;4;0;0;1,000
+A_regras;impactos_migracao;M8;Brigas e desordem em bares;3;2;0;1;0,800
+A_regras;impactos_migracao;M7;Consumo excessivo de álcool;2;1;0;1;0,667
+A_regras;impactos_migracao;M2;Renda extra com aluguel de imóveis;2;1;0;1;0,667
+A_regras;impactos_migracao;M11;Assédio ou desrespeito a mulheres;1;1;0;0;1,000
+A_regras;impactos_migracao;M10;Perda do sossego e tensão na convivência;1;1;0;0;1,000
+A_regras;impactos_migracao;M12;Escassez de mão de obra rural;1;0;0;1;0,000
+A_regras;sobrecarga_outros_servicos;S2;Transporte coletivo ou escolar;4;4;1;0;0,889
+A_regras;sobrecarga_outros_servicos;S1;Coleta de lixo;7;7;0;0;1,000
+A_regras;sobrecarga_outros_servicos;S3;Creches;2;2;0;0;1,000
+A_regras;sobrecarga_outros_servicos;S4;Escolas;1;0;0;1;0,000
+A_regras;sobrecarga_outros_servicos;S6;Assistência social;1;1;0;0;1,000
+A_regras;sobrecarga_outros_servicos;S5;Iluminação e manutenção urbana;1;1;0;0;1,000
+A_regras;delitos_mais_comuns;D4;Brigas em bares;4;4;0;0;1,000
+A_regras;delitos_mais_comuns;D1;Furtos e roubos de bens;10;9;0;1;0,947
+A_regras;delitos_mais_comuns;D7;Violência doméstica;2;2;0;0;1,000
+A_regras;delitos_mais_comuns;D9;Perturbação do sossego;2;2;0;0;1,000
+A_regras;delitos_mais_comuns;D3;Arrombamentos;2;2;0;0;1,000
+A_regras;delitos_mais_comuns;D6;Assédio contra mulheres e jovens;2;2;0;0;1,000
+A_regras;delitos_mais_comuns;D10;Tráfico e uso de drogas;1;1;0;0;1,000
+A_regras;delitos_mais_comuns;D2;Assaltos com violência ou ameaça;1;1;0;0;1,000
+A_regras;impactos_ambientais_saude;A2;Problemas respiratórios;6;6;0;0;1,000
+A_regras;impactos_ambientais_saude;A1;Poeira e poluição do ar;10;10;0;0;1,000
+A_regras;impactos_ambientais_saude;A3;Assoreamento e poluição de córregos;4;4;0;0;1,000
+A_regras;impactos_ambientais_saude;A5;Fuga e morte de fauna silvestre;2;2;0;0;1,000
+A_regras;impactos_ambientais_saude;A7;Prejuízo à agricultura e apicultura;1;1;0;0;1,000
+A_regras;impactos_ambientais_saude;A9;Alergias e doenças de pele;1;1;0;0;1,000
+A_regras;impactos_ambientais_saude;A4;Perda de fauna aquática;1;1;0;0;1,000
+A_regras;efeitos_positivos_mineradora;P1;Geração de empregos;9;9;0;0;1,000
+A_regras;efeitos_positivos_mineradora;P2;Aquecimento da economia local;5;5;0;0;1,000
+A_regras;efeitos_positivos_mineradora;P3;Arrecadação de impostos municipais;4;4;0;0;1,000
+A_regras;efeitos_positivos_mineradora;P4;Ações sociais e doações;2;2;0;0;1,000
+A_regras;efeitos_positivos_mineradora;P5;Qualificação profissional;2;2;0;0;1,000
+A_regras;efeitos_positivos_mineradora;P6;Melhoria de infraestrutura;1;1;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N8;Ruído e explosões;3;3;1;0;0,857
+A_regras;efeitos_negativos_mineradora;N1;Poeira e danos à saúde;10;10;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N2;Sobrecarga do sistema de saúde;5;4;0;1;0,889
+A_regras;efeitos_negativos_mineradora;N4;Aumento da insegurança;2;2;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N3;Destruição de vias e calçamento;3;2;0;1;0,800
+A_regras;efeitos_negativos_mineradora;N5;Risco de escassez de água e nascentes;4;4;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N6;Poluição e assoreamento de córregos;2;2;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N11;Prejuízo à agricultura e apicultura;1;1;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N13;Falta de diálogo e transparência;1;0;0;1;0,000
+A_regras;efeitos_negativos_mineradora;N7;Perda de acesso a áreas tradicionais;1;1;0;0;1,000
+A_regras;efeitos_negativos_mineradora;N10;Fim do sossego e perda de qualidade de vida;1;1;0;0;1,000
+A_regras;demandas_comunidade;R6;Apoio ao posto de saúde;3;3;0;0;1,000
+A_regras;demandas_comunidade;R1;Alojamento próprio fora da área urbana;2;2;0;0;1,000
+A_regras;demandas_comunidade;R5;Pavimentação e controle de poeira nas vias;5;4;0;1;0,889
+A_regras;demandas_comunidade;R2;Fiscalização e regras de conduta dos trabalhadores;3;3;0;0;1,000
+A_regras;demandas_comunidade;R4;Posto fixo da Polícia Militar;2;2;0;0;1,000
+A_regras;demandas_comunidade;R9;Canal permanente de diálogo com a comunidade;4;4;0;0;1,000
+A_regras;demandas_comunidade;R3;Contratação prioritária de mão de obra local;3;2;0;1;0,800
+A_regras;demandas_comunidade;R10;Qualificação profissional para jovens locais;4;4;0;0;1,000
+A_regras;demandas_comunidade;R13;Apoio à agricultura familiar;2;2;0;0;1,000
+A_regras;demandas_comunidade;R14;Proteção e monitoramento de nascentes e córregos;3;3;0;0;1,000
+A_regras;demandas_comunidade;R8;Indenização ou compensação aos atingidos;3;3;0;0;1,000
+A_regras;demandas_comunidade;R15;Proteção do território tradicional;1;1;0;0;1,000
+B_parecenca;impactos_migracao;M3;Aumento dos aluguéis;6;6;1;0;0,923
+B_parecenca;impactos_migracao;M9;Ruído e som alto;3;3;0;0;1,000
+B_parecenca;impactos_migracao;M1;Aquecimento do comércio e serviços locais;7;6;0;1;0,923
+B_parecenca;impactos_migracao;M13;Imprudência no trânsito;0;0;2;0;0,000
+B_parecenca;impactos_migracao;M4;Aumento do custo de vida;4;4;1;0;0,889
+B_parecenca;impactos_migracao;M8;Brigas e desordem em bares;3;3;1;0;0,857
+B_parecenca;impactos_migracao;M7;Consumo excessivo de álcool;2;2;1;0;0,800
+B_parecenca;impactos_migracao;M2;Renda extra com aluguel de imóveis;2;1;0;1;0,667
+B_parecenca;impactos_migracao;M11;Assédio ou desrespeito a mulheres;1;1;0;0;1,000
+B_parecenca;impactos_migracao;M10;Perda do sossego e tensão na convivência;1;1;0;0;1,000
+B_parecenca;impactos_migracao;M12;Escassez de mão de obra rural;1;1;0;0;1,000
+B_parecenca;sobrecarga_outros_servicos;S2;Transporte coletivo ou escolar;4;4;0;0;1,000
+B_parecenca;sobrecarga_outros_servicos;S1;Coleta de lixo;7;6;0;1;0,923
+B_parecenca;sobrecarga_outros_servicos;S3;Creches;2;2;0;0;1,000
+B_parecenca;sobrecarga_outros_servicos;S4;Escolas;1;0;0;1;0,000
+B_parecenca;sobrecarga_outros_servicos;S6;Assistência social;1;0;0;1;0,000
+B_parecenca;sobrecarga_outros_servicos;S5;Iluminação e manutenção urbana;1;1;0;0;1,000
+B_parecenca;delitos_mais_comuns;D5;Agressões com arma branca;0;0;4;0;0,000
+B_parecenca;delitos_mais_comuns;D4;Brigas em bares;4;4;0;0;1,000
+B_parecenca;delitos_mais_comuns;D1;Furtos e roubos de bens;10;9;0;1;0,947
+B_parecenca;delitos_mais_comuns;D7;Violência doméstica;2;2;0;0;1,000
+B_parecenca;delitos_mais_comuns;D9;Perturbação do sossego;2;2;0;0;1,000
+B_parecenca;delitos_mais_comuns;D3;Arrombamentos;2;2;0;0;1,000
+B_parecenca;delitos_mais_comuns;D6;Assédio contra mulheres e jovens;2;2;0;0;1,000
+B_parecenca;delitos_mais_comuns;D10;Tráfico e uso de drogas;1;1;0;0;1,000
+B_parecenca;delitos_mais_comuns;D2;Assaltos com violência ou ameaça;1;1;0;0;1,000
+B_parecenca;impactos_ambientais_saude;A2;Problemas respiratórios;6;2;0;4;0,500
+B_parecenca;impactos_ambientais_saude;A1;Poeira e poluição do ar;10;9;0;1;0,947
+B_parecenca;impactos_ambientais_saude;A3;Assoreamento e poluição de córregos;4;4;0;0;1,000
+B_parecenca;impactos_ambientais_saude;A5;Fuga e morte de fauna silvestre;2;2;0;0;1,000
+B_parecenca;impactos_ambientais_saude;A7;Prejuízo à agricultura e apicultura;1;0;0;1;0,000
+B_parecenca;impactos_ambientais_saude;A9;Alergias e doenças de pele;1;1;0;0;1,000
+B_parecenca;impactos_ambientais_saude;A4;Perda de fauna aquática;1;1;0;0;1,000
+B_parecenca;efeitos_positivos_mineradora;P1;Geração de empregos;9;9;0;0;1,000
+B_parecenca;efeitos_positivos_mineradora;P2;Aquecimento da economia local;5;5;0;0;1,000
+B_parecenca;efeitos_positivos_mineradora;P3;Arrecadação de impostos municipais;4;3;0;1;0,857
+B_parecenca;efeitos_positivos_mineradora;P4;Ações sociais e doações;2;2;0;0;1,000
+B_parecenca;efeitos_positivos_mineradora;P5;Qualificação profissional;2;1;0;1;0,667
+B_parecenca;efeitos_positivos_mineradora;P6;Melhoria de infraestrutura;1;1;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N8;Ruído e explosões;3;3;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N1;Poeira e danos à saúde;10;10;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N2;Sobrecarga do sistema de saúde;5;4;0;1;0,889
+B_parecenca;efeitos_negativos_mineradora;N4;Aumento da insegurança;2;2;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N3;Destruição de vias e calçamento;3;2;0;1;0,800
+B_parecenca;efeitos_negativos_mineradora;N5;Risco de escassez de água e nascentes;4;4;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N6;Poluição e assoreamento de córregos;2;2;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N11;Prejuízo à agricultura e apicultura;1;0;0;1;0,000
+B_parecenca;efeitos_negativos_mineradora;N9;Degradação ambiental geral;0;0;1;0;0,000
+B_parecenca;efeitos_negativos_mineradora;N13;Falta de diálogo e transparência;1;0;0;1;0,000
+B_parecenca;efeitos_negativos_mineradora;N7;Perda de acesso a áreas tradicionais;1;1;0;0;1,000
+B_parecenca;efeitos_negativos_mineradora;N10;Fim do sossego e perda de qualidade de vida;1;1;0;0;1,000
+B_parecenca;demandas_comunidade;R6;Apoio ao posto de saúde;3;1;1;2;0,400
+B_parecenca;demandas_comunidade;R1;Alojamento próprio fora da área urbana;2;2;0;0;1,000
+B_parecenca;demandas_comunidade;R5;Pavimentação e controle de poeira nas vias;5;4;1;1;0,800
+B_parecenca;demandas_comunidade;R2;Fiscalização e regras de conduta dos trabalhadores;3;3;0;0;1,000
+B_parecenca;demandas_comunidade;R4;Posto fixo da Polícia Militar;2;2;0;0;1,000
+B_parecenca;demandas_comunidade;R9;Canal permanente de diálogo com a comunidade;4;4;2;0;0,800
+B_parecenca;demandas_comunidade;R3;Contratação prioritária de mão de obra local;3;3;1;0;0,857
+B_parecenca;demandas_comunidade;R13;Apoio à agricultura familiar;2;2;0;0;1,000
+B_parecenca;demandas_comunidade;R10;Qualificação profissional para jovens locais;4;2;0;2;0,667
+B_parecenca;demandas_comunidade;R14;Proteção e monitoramento de nascentes e córregos;3;3;0;0;1,000
+B_parecenca;demandas_comunidade;R8;Indenização ou compensação aos atingidos;3;3;0;0;1,000
+B_parecenca;demandas_comunidade;R11;Ações educativas de integração com a comunidade;0;0;1;0;0,000
+B_parecenca;demandas_comunidade;R15;Proteção do território tradicional;1;1;0;0;1,000

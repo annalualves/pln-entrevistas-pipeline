@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Arquivos temporários do Office, do sistema e de editores
+~$*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Material antigo / rascunhos (não faz parte da entrega)
+_arquivo_antigo/

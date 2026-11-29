@@ -1,0 +1,21 @@
+﻿metodo;codigo;arquivo;conjunto;entrevistador_certo;entrevistador_previsto;pares_gold;pares_previstos;limites_certos;limites_a_mais;limites_faltando;pares_exatos
+A_fixo;ENT-2026-062;Transcrição de Entrevista - Valéria.docx;teste;1;A;25;25;25;0;0;25
+A_fixo;ENT-2026-063;Transcrição de Entrevista - Dona Dalva.docx;teste;1;A;26;26;26;0;0;26
+A_fixo;ENT-2026-064;Transcrição de Entrevista - Geovane.docx;teste;0;A;26;14;0;14;26;0
+A_fixo;ENT-2026-065;Transcrição de Entrevista - Wellington.docx;teste;1;A;27;27;27;0;0;27
+A_fixo;ENT-2026-066;Transcrição de Entrevista - Dona Teresinha.docx;teste;1;A;26;26;26;0;0;26
+A_fixo;ENT-2026-067;Transcrição de Entrevista - Bianca.docx;teste;1;A;26;26;26;0;0;26
+A_fixo;ENT-2026-068;Transcrição de Entrevista - Everton.docx;teste;1;A;26;26;26;0;0;26
+A_fixo;ENT-2026-069;Transcrição de Entrevista - Dona Neuza.docx;teste;1;A;28;28;28;0;0;28
+A_fixo;ENT-2026-070;Transcrição de Entrevista - Seu Aristides.docx;teste;1;A;27;27;27;0;0;27
+A_fixo;ENT-2026-071;Transcrição de Entrevista - Cláudia.docx;teste;1;A;27;27;27;0;0;27
+B_conteudo;ENT-2026-062;Transcrição de Entrevista - Valéria.docx;teste;1;A;25;25;25;0;0;25
+B_conteudo;ENT-2026-063;Transcrição de Entrevista - Dona Dalva.docx;teste;1;A;26;26;26;0;0;26
+B_conteudo;ENT-2026-064;Transcrição de Entrevista - Geovane.docx;teste;1;B;26;26;26;0;0;26
+B_conteudo;ENT-2026-065;Transcrição de Entrevista - Wellington.docx;teste;1;A;27;27;27;0;0;27
+B_conteudo;ENT-2026-066;Transcrição de Entrevista - Dona Teresinha.docx;teste;1;A;26;26;26;0;0;26
+B_conteudo;ENT-2026-067;Transcrição de Entrevista - Bianca.docx;teste;1;A;26;26;26;0;0;26
+B_conteudo;ENT-2026-068;Transcrição de Entrevista - Everton.docx;teste;1;A;26;26;26;0;0;26
+B_conteudo;ENT-2026-069;Transcrição de Entrevista - Dona Neuza.docx;teste;1;A;28;28;28;0;0;28
+B_conteudo;ENT-2026-070;Transcrição de Entrevista - Seu Aristides.docx;teste;1;A;27;27;27;0;0;27
+B_conteudo;ENT-2026-071;Transcrição de Entrevista - Cláudia.docx;teste;1;A;27;27;27;0;0;27
